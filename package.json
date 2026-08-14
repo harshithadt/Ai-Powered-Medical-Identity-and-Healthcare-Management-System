@@ -1,0 +1,16 @@
+{
+  "name": "mediid-ai",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace backend start\" \"npm --workspace frontend start\"",
+    "backend": "npm --workspace backend start",
+    "frontend": "npm --workspace frontend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
